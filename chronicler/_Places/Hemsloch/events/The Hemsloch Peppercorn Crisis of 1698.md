@@ -1,0 +1,9 @@
+---
+tags: [ Events, Hemsloch ]
+title: The Hemsloch Peppercorn Crisis of 1698
+---
+  The Hemsloch Peppercorn Crisis of 1698 was a period of economic instability caused by a decentralization of governmental power serving to be a keystone for the Hemsloch Defeat by Restoration Crusades.
+
+  During this time, Hemsloch was figureheaded by Fabian Fawkes, a hemslic that left the country during his childhood to become a spice salesman. Coming back to his home country, he decided to become a politician. Bringing the Fawkes Spice Company to Hemsloch, he brought enough riches to the Free Vassal Chester to elevate its status as a High Confederate Constituent. The most profitable spice, and what Fabian shifted toward, is the peppercorn. Grown in a specially made Cynewit class greenhouse, this plant became the darling of not only the confederacy, but Cyneham and even Kerstoch. Thus, the entire country’s wealth increased 50%.
+
+  The problem however, is that under Hemsloch law, the Free Vassal Chester was not obligated to share its wealth with any of the other constituents. Thereby resulting Chester to hoard this new 50% entirely to itself. The other constituents could do nothing about it, and while unpopular, due to Chester’s success, Fabian Fawkes rose to figurehead. So, coming to  Vaelira 23rd 1698, Fabian was assassinated by a mercenary hired by the Pharaloch Constituent. Pharaloch’s minister, James Cranbog, was the previous figurehead before Fabian, and publicly denounced him earlier that year. So, having no proof but knowing the perpetrator, the employees of Fawkes Spice Company went on strike, refusing to give any peppercorn to the “traitors” of the nation. This continued to cascade into a forcible seizing of FSC property by Pharaloch, which continued this domino effect into an eventual civil war. The effects of which only trumped in 1801 after the Restoration Crusades knocked on their door.
