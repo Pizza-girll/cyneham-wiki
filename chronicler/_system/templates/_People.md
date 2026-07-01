@@ -1,6 +1,6 @@
 ---
 title: Placeholder Von Cyneham
-tags: [ Person,]
+tags: [ People,]
 subtitle: Title
 image: [ [ placeholder.jpg, "X" ] ]
 layout:
@@ -22,8 +22,13 @@ father: X
 mother: X
 religion: X
 ---
-# Overview
+<div style='border: 1px solid var(--color-accent-primary); background: rgba(45, 74, 62, 0.05); padding: 6px 12px; border-radius: 2px; width: 50%;'><span style=' font-size: 15px; color: var(--color-text-secondary);'>
+  This article is about the person For other uses, see ((disambiguation article))
+</span></div>
 
+
+# Overview
+[[_People]]
 # Early Life
 
 # Career
